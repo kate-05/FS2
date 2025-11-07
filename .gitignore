@@ -1,0 +1,5 @@
+ffmpeg/
+size_analysis_*.txt
+analyze_size copy.txt
+analyze_size - 복사본*
+
