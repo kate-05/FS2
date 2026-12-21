@@ -61,6 +61,9 @@ def main() -> None:
     if not text:
         sys.exit("초안이 비어 있습니다.")
 
+    if "xx" in text.lower() and not args.dry_run:
+        sys.exit("초안에 'xx' 자리표시자가 남아 있습니다. 숫자를 채운 뒤 다시 실행하세요.")
+
     print("-" * 40, f"\n[{args.room}] 에 보낼 내용:\n\n{text}\n" + "-" * 40)
     if args.dry_run:
         print("dry-run: 전송하지 않았습니다.")
